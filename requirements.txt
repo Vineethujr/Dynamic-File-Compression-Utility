@@ -1,0 +1,9 @@
+# Web UI (includes pandas)
+streamlit>=1.35.0
+
+# Optional high-performance compression codecs
+zstandard>=0.22.0
+brotli>=1.1.0
+
+# Testing
+pytest>=8.0.0

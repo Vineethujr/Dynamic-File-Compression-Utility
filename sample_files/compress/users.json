@@ -1,0 +1,1056 @@
+{
+  "project": "Dynamic File Compression Utility",
+  "version": "0.1.0",
+  "records": [
+    {
+      "id": 0,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 0.52
+    },
+    {
+      "id": 1,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": false,
+      "score": 30.83
+    },
+    {
+      "id": 2,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 35.99
+    },
+    {
+      "id": 3,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 26.98
+    },
+    {
+      "id": 4,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": true,
+      "score": 13.25
+    },
+    {
+      "id": 5,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 18.74
+    },
+    {
+      "id": 6,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 44.88
+    },
+    {
+      "id": 7,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": false,
+      "score": 55.47
+    },
+    {
+      "id": 8,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 40.8
+    },
+    {
+      "id": 9,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 2.63
+    },
+    {
+      "id": 10,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": true,
+      "score": 35.39
+    },
+    {
+      "id": 11,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 9.31
+    },
+    {
+      "id": 12,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 59.8
+    },
+    {
+      "id": 13,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": false,
+      "score": 32.44
+    },
+    {
+      "id": 14,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 38.52
+    },
+    {
+      "id": 15,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 29.18
+    },
+    {
+      "id": 16,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": true,
+      "score": 38.78
+    },
+    {
+      "id": 17,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 8.47
+    },
+    {
+      "id": 18,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 90.11
+    },
+    {
+      "id": 19,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": false,
+      "score": 90.52
+    },
+    {
+      "id": 20,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 97.82
+    },
+    {
+      "id": 21,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 57.2
+    },
+    {
+      "id": 22,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": true,
+      "score": 16.96
+    },
+    {
+      "id": 23,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 38.07
+    },
+    {
+      "id": 24,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 13.88
+    },
+    {
+      "id": 25,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": false,
+      "score": 30.11
+    },
+    {
+      "id": 26,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 49.31
+    },
+    {
+      "id": 27,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 6.33
+    },
+    {
+      "id": 28,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": true,
+      "score": 43.47
+    },
+    {
+      "id": 29,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 42.11
+    },
+    {
+      "id": 30,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 48.42
+    },
+    {
+      "id": 31,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": false,
+      "score": 7.69
+    },
+    {
+      "id": 32,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 25.17
+    },
+    {
+      "id": 33,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 24.66
+    },
+    {
+      "id": 34,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": true,
+      "score": 62.5
+    },
+    {
+      "id": 35,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 59.38
+    },
+    {
+      "id": 36,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 19.55
+    },
+    {
+      "id": 37,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": false,
+      "score": 10.7
+    },
+    {
+      "id": 38,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 30.47
+    },
+    {
+      "id": 39,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 94.88
+    },
+    {
+      "id": 40,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": true,
+      "score": 33.22
+    },
+    {
+      "id": 41,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 62.02
+    },
+    {
+      "id": 42,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 80.41
+    },
+    {
+      "id": 43,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": false,
+      "score": 32.95
+    },
+    {
+      "id": 44,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 33.47
+    },
+    {
+      "id": 45,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 81.55
+    },
+    {
+      "id": 46,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": true,
+      "score": 85.95
+    },
+    {
+      "id": 47,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 97.42
+    },
+    {
+      "id": 48,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 13.61
+    },
+    {
+      "id": 49,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": false,
+      "score": 32.07
+    },
+    {
+      "id": 50,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 94.73
+    },
+    {
+      "id": 51,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 20.09
+    },
+    {
+      "id": 52,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": true,
+      "score": 31.42
+    },
+    {
+      "id": 53,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 96.46
+    },
+    {
+      "id": 54,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 96.87
+    },
+    {
+      "id": 55,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": false,
+      "score": 29.14
+    },
+    {
+      "id": 56,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 69.5
+    },
+    {
+      "id": 57,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 49.1
+    },
+    {
+      "id": 58,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": true,
+      "score": 57.59
+    },
+    {
+      "id": 59,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 24.24
+    },
+    {
+      "id": 60,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 37.61
+    },
+    {
+      "id": 61,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": false,
+      "score": 81.65
+    },
+    {
+      "id": 62,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 39.29
+    },
+    {
+      "id": 63,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 11.39
+    },
+    {
+      "id": 64,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": true,
+      "score": 56.39
+    },
+    {
+      "id": 65,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 59.22
+    },
+    {
+      "id": 66,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 54.56
+    },
+    {
+      "id": 67,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": false,
+      "score": 68.17
+    },
+    {
+      "id": 68,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 55.01
+    },
+    {
+      "id": 69,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 95.3
+    },
+    {
+      "id": 70,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": true,
+      "score": 46.16
+    },
+    {
+      "id": 71,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 70.84
+    },
+    {
+      "id": 72,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 43.85
+    },
+    {
+      "id": 73,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": false,
+      "score": 29.13
+    },
+    {
+      "id": 74,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 69.28
+    },
+    {
+      "id": 75,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 81.9
+    },
+    {
+      "id": 76,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": true,
+      "score": 79.57
+    },
+    {
+      "id": 77,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 40.91
+    },
+    {
+      "id": 78,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 49.93
+    },
+    {
+      "id": 79,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": false,
+      "score": 63.33
+    },
+    {
+      "id": 80,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 24.2
+    },
+    {
+      "id": 81,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 65.87
+    },
+    {
+      "id": 82,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": true,
+      "score": 71.52
+    },
+    {
+      "id": 83,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 78.91
+    },
+    {
+      "id": 84,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 7.4
+    },
+    {
+      "id": 85,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": false,
+      "score": 99.07
+    },
+    {
+      "id": 86,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 47.92
+    },
+    {
+      "id": 87,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 40.08
+    },
+    {
+      "id": 88,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": true,
+      "score": 50.66
+    },
+    {
+      "id": 89,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 92.04
+    },
+    {
+      "id": 90,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 69.17
+    },
+    {
+      "id": 91,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": false,
+      "score": 54.36
+    },
+    {
+      "id": 92,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 79.07
+    },
+    {
+      "id": 93,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 35.95
+    },
+    {
+      "id": 94,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": true,
+      "score": 89.55
+    },
+    {
+      "id": 95,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 53.69
+    },
+    {
+      "id": 96,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 63.82
+    },
+    {
+      "id": 97,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": false,
+      "score": 8.5
+    },
+    {
+      "id": 98,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 76.9
+    },
+    {
+      "id": 99,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 65.76
+    },
+    {
+      "id": 100,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": true,
+      "score": 35.5
+    },
+    {
+      "id": 101,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 64.7
+    },
+    {
+      "id": 102,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 4.43
+    },
+    {
+      "id": 103,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": false,
+      "score": 98.36
+    },
+    {
+      "id": 104,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 67.75
+    },
+    {
+      "id": 105,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 39.96
+    },
+    {
+      "id": 106,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": true,
+      "score": 75.27
+    },
+    {
+      "id": 107,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 96.57
+    },
+    {
+      "id": 108,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 43.05
+    },
+    {
+      "id": 109,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": false,
+      "score": 1.05
+    },
+    {
+      "id": 110,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 25.87
+    },
+    {
+      "id": 111,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 51.07
+    },
+    {
+      "id": 112,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": true,
+      "score": 51.88
+    },
+    {
+      "id": 113,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 58.05
+    },
+    {
+      "id": 114,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 57.52
+    },
+    {
+      "id": 115,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": false,
+      "score": 44.58
+    },
+    {
+      "id": 116,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 39.11
+    },
+    {
+      "id": 117,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 77.23
+    },
+    {
+      "id": 118,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": true,
+      "score": 58.86
+    },
+    {
+      "id": 119,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 50.05
+    },
+    {
+      "id": 120,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 34.5
+    },
+    {
+      "id": 121,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": false,
+      "score": 2.46
+    },
+    {
+      "id": 122,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 10.45
+    },
+    {
+      "id": 123,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 41.6
+    },
+    {
+      "id": 124,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": true,
+      "score": 96.17
+    },
+    {
+      "id": 125,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 11.61
+    },
+    {
+      "id": 126,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 94.07
+    },
+    {
+      "id": 127,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": false,
+      "score": 14.17
+    },
+    {
+      "id": 128,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 31.19
+    },
+    {
+      "id": 129,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 45.53
+    },
+    {
+      "id": 130,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": true,
+      "score": 20.69
+    },
+    {
+      "id": 131,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 48.29
+    },
+    {
+      "id": 132,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 47.62
+    },
+    {
+      "id": 133,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": false,
+      "score": 43.82
+    },
+    {
+      "id": 134,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 69.68
+    },
+    {
+      "id": 135,
+      "service": "svc-0",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 31.89
+    },
+    {
+      "id": 136,
+      "service": "svc-1",
+      "region": "us-east-1",
+      "active": true,
+      "score": 30.03
+    },
+    {
+      "id": 137,
+      "service": "svc-2",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 81.02
+    },
+    {
+      "id": 138,
+      "service": "svc-3",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 11.51
+    },
+    {
+      "id": 139,
+      "service": "svc-4",
+      "region": "us-east-1",
+      "active": false,
+      "score": 84.92
+    },
+    {
+      "id": 140,
+      "service": "svc-0",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 64.8
+    },
+    {
+      "id": 141,
+      "service": "svc-1",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 67.71
+    },
+    {
+      "id": 142,
+      "service": "svc-2",
+      "region": "us-east-1",
+      "active": true,
+      "score": 16.44
+    },
+    {
+      "id": 143,
+      "service": "svc-3",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 98.39
+    },
+    {
+      "id": 144,
+      "service": "svc-4",
+      "region": "ap-south-1",
+      "active": true,
+      "score": 24.39
+    },
+    {
+      "id": 145,
+      "service": "svc-0",
+      "region": "us-east-1",
+      "active": false,
+      "score": 17.45
+    },
+    {
+      "id": 146,
+      "service": "svc-1",
+      "region": "eu-west-1",
+      "active": true,
+      "score": 16.01
+    },
+    {
+      "id": 147,
+      "service": "svc-2",
+      "region": "ap-south-1",
+      "active": false,
+      "score": 55.98
+    },
+    {
+      "id": 148,
+      "service": "svc-3",
+      "region": "us-east-1",
+      "active": true,
+      "score": 95.85
+    },
+    {
+      "id": 149,
+      "service": "svc-4",
+      "region": "eu-west-1",
+      "active": false,
+      "score": 23.19
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "app": "demo",
+  "mode": "balanced",
+  "retries": 3
+}

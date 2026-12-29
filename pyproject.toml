@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfc-utility"
+version = "0.1.0"
+description = "Content-aware, streaming-first lossless file compression utility with SHA-256 manifests, CLI, and Streamlit UI."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Archiving :: Compression",
+]
+
+[project.optional-dependencies]
+zstd = ["zstandard>=0.22.0"]
+brotli = ["brotli>=1.1.0"]
+ui = ["streamlit>=1.35.0"]
+dev = ["pytest>=8.0.0"]
+all = [
+    "zstandard>=0.22.0",
+    "brotli>=1.1.0",
+    "streamlit>=1.35.0",
+]
+
+[project.scripts]
+dfc = "dfc.cli:main"
+
+[tool.setuptools]
+py-modules = ["app", "run", "ui_services"]
+
+[tool.setuptools.packages.find]
+include = ["dfc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
